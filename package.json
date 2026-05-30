@@ -1,0 +1,79 @@
+{
+  "name": "ai-code-assistant",
+  "version": "1.0.0",
+  "description": "AI coding assistant with configurable providers and project context",
+  "main": "src/index.js",
+  "bin": {
+    "ai-code": "./bin/ai-code.js",
+    "ai-assistant": "./bin/ai-code.js"
+  },
+  "scripts": {
+    "start": "node bin/ai-code.js",
+    "setup": "node src/setup.js",
+    "dev": "node bin/ai-code.js",
+    "test": "node test.js",
+    "postinstall": "echo '✅ AI Coding Assistant installed! Run \"ai-code --setup\" to configure'",
+    "clean": "rm -rf node_modules package-lock.json && npm install",
+    "update": "npm update",
+    "help": "node bin/ai-code.js --help",
+    "scan": "node bin/ai-code.js --scan"
+  },
+  "keywords": [
+    "ai",
+    "coding-assistant",
+    "cli",
+    "llm",
+    "gemini",
+    "openrouter",
+    "groq",
+    "cerebras",
+    "cohere",
+    "together",
+    "deepinfra",
+    "lepton",
+    "huggingface",
+    "code-generation",
+    "developer-tools",
+    "failover",
+    "rate-limit",
+    "free-ai",
+    "terminal",
+    "productivity"
+  ],
+  "author": "Praveen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PraveenMistry/ai-coding-assistant"
+  },
+  "bugs": {
+    "url": "https://github.com/PraveenMistry/ai-coding-assistant/issues"
+  },
+  "homepage": "https://github.com/PraveenMistry/ai-coding-assistant#readme",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.5",
+    "ora": "^5.4.1",
+    "commander": "^11.1.0",
+    "open": "^9.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
